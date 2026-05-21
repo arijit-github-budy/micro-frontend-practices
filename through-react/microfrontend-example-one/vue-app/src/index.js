@@ -1,0 +1,15 @@
+import { createApp } from 'vue';
+import App from './App.vue';
+
+const mount = (el) => {
+    const app = createApp(App);
+    app.mount(el);
+    return app;
+}
+
+const devRoot = document.querySelector('#vue-app');
+if (devRoot) {
+    mount(devRoot);
+}
+
+export { mount }
